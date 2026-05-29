@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Claspdoc — Personal Finance App</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: #f8fafc;
+      color: #1e293b;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+    header {
+      background: linear-gradient(135deg, #1e40af 0%, #1d4ed8 50%, #2563eb 100%);
+      color: #fff;
+      padding: 48px 24px 40px;
+      text-align: center;
+    }
+    .logo-mark {
+      width: 72px; height: 72px;
+      background: rgba(255,255,255,.15);
+      border-radius: 20px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 36px;
+      margin-bottom: 16px;
+    }
+    header h1 { font-size: 32px; font-weight: 800; letter-spacing: -.5px; }
+    header p  { font-size: 15px; opacity: .8; margin-top: 6px; }
+
+    .badge {
+      display: inline-block;
+      background: #fef3c7;
+      color: #92400e;
+      border: 1px solid #fcd34d;
+      border-radius: 999px;
+      padding: 5px 14px;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: .04em;
+      margin-top: 16px;
+      text-transform: uppercase;
+    }
+
+    main {
+      max-width: 600px;
+      margin: 48px auto;
+      padding: 0 24px;
+      flex: 1;
+    }
+
+    .card {
+      background: #fff;
+      border: 1px solid #e2e8f0;
+      border-radius: 14px;
+      padding: 28px;
+      margin-bottom: 20px;
+      box-shadow: 0 1px 4px rgba(0,0,0,.05);
+    }
+    .card h2 {
+      font-size: 16px;
+      font-weight: 700;
+      color: #1e293b;
+      margin-bottom: 10px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .card p, .card li {
+      font-size: 14px;
+      color: #475569;
+      line-height: 1.65;
+    }
+    .card ul { padding-left: 20px; margin-top: 8px; }
+    .card li { margin-bottom: 4px; }
+
+    .warning-card {
+      background: #fffbeb;
+      border-color: #fcd34d;
+    }
+    .warning-card h2 { color: #92400e; }
+    .warning-card p  { color: #78350f; }
+
+    .contact {
+      font-size: 13px;
+      color: #94a3b8;
+      text-align: center;
+      padding: 12px;
+    }
+    .contact a { color: #2563eb; text-decoration: none; }
+
+    footer {
+      border-top: 1px solid #e2e8f0;
+      padding: 20px 24px;
+      text-align: center;
+      font-size: 12px;
+      color: #94a3b8;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="logo-mark">🗂️</div>
+  <h1>Claspdoc</h1>
+  <p>Personal File Cabinet &amp; Financial Organizer</p>
+  <div class="badge">⚠ Personal Use Only — Not a Public Application</div>
+</header>
+
+<main>
+
+  <div class="card warning-card">
+    <h2>⚠️ Not Available for Public or Commercial Use</h2>
+    <p>
+      Claspdoc is a <strong>private, personal application</strong> built and used exclusively
+      by its owner for personal financial record-keeping. It is not a product, service, or
+      platform available to the public. No other individuals have access to this application
+      or its data.
+    </p>
+  </div>
+
+  <div class="card">
+    <h2>📋 About This Application</h2>
+    <p>Claspdoc is a locally-run personal finance and document management tool used to:</p>
+    <ul>
+      <li>Organize personal and small-business financial records</li>
+      <li>Track income and expenses across personal bank accounts</li>
+      <li>Import and categorize bank transactions</li>
+      <li>Maintain a personal document archive</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>🏦 Plaid Integration</h2>
+    <p>
+      This application uses Plaid solely to connect the owner's own bank accounts for
+      personal financial management. Bank credentials and data are accessed only by the
+      application owner and are never shared, sold, stored on external servers, or used
+      for any commercial purpose.
+    </p>
+  </div>
+
+  <div class="card">
+    <h2>🔒 Data &amp; Privacy</h2>
+    <ul>
+      <li>All data is stored locally on the owner's personal devices</li>
+      <li>No data is transmitted to third parties (except Plaid for account linking)</li>
+      <li>No user accounts, no public access, no commercial use</li>
+      <li>Bank credentials are stored exclusively in macOS Keychain</li>
+    </ul>
+  </div>
+
+  <div class="contact">
+    Questions? Contact <a href="mailto:rjared@rjared.com">rjared@rjared.com</a>
+  </div>
+
+</main>
+
+<footer>
+  Claspdoc &nbsp;·&nbsp; Private Personal Application &nbsp;·&nbsp; © 2025 Roger Jared
+</footer>
+
+</body>
+</html>
